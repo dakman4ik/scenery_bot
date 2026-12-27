@@ -53,9 +53,10 @@ def mood_track(mood_zapr: str):
                 album_id = best_track.albums.id
             
         if album_id:
-            track_link = f"https://yandex.ru/{album_id}/track/{track_id}"
+            music.yandex.ru/album/<id>/track/<id>
+            track_link = f"https://music.yandex.ru/album/{album_id}/track/{track_id}"
         else:
-            track_link = f"https://yandex.ru/{track_id}"
+            track_link = f"https://music.yandex.ru{track_id}"
             
         return {"artists": artists, "title": title, "link": track_link}
     except Exception:
