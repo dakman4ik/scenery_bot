@@ -6,6 +6,6 @@ COPY requirements.txt .
 
 RUN pip install -r requirements.txt
 
-COPY AIpy.py .
+COPY scenerybot/scenerybot.py .
 
-CMD ["python", "AIpy.py"]
+CMD ["python", "scenerybot.py"]
